@@ -1,0 +1,108 @@
+
+/* Reset & Fonts */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  background: #111;
+  color: #fff;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: #000;
+  position: sticky;
+  top: 0;
+}
+.main {
+  font-size: 22px;
+  font-weight: bold;
+}
+.main span {
+  color: whitesmoke;
+
+}
+nav ul {
+  list-style: none;
+  display: flex;
+}
+nav ul li {
+  margin-left: 25px;
+  font-weight: bolder;
+}
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 16px;
+  transition: 0.3s;
+  font-weight: bolder;
+}
+nav ul li a:hover {
+  color: crimson;
+}
+
+.btn{
+    display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: crimson;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+
+}
+.main1{
+  align-items: baseline;
+  align-content: center;
+  justify-content: space-between;
+  padding: 50px 100px;
+  min-height: 90vh;
+  margin-bottom: 10px;
+  max-width: 80%;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  padding: 80px 100px;
+}
+
+.main1 p{
+    font-weight:bold;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+   letter-spacing: 5px;
+    }
+
+.main1 h1{
+    font-family: forte;
+    font-size: 60px;
+}
+.main1 h2{
+    font-size: 33px;
+    font-family: Arial, Helvetica, sans-serif;}
+
+.IMAGE{
+    display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 100px;
+  min-height: 90vh;
+}
+/* Hero Image */
+.hero.img img {
+  max-width: 380px;
+  border-radius: 10px;
+  margin-top: 20px;
+  max-width: 300px;
+  flex-direction: column;
+
+}
+.main1{ 
+    font-size: 25px;
+}
